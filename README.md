@@ -5,23 +5,25 @@
 | Project | What it is | Live |
 |---|---|---|
 | **[Cranpose](https://github.com/samoylenkodmitry/Cranpose)** | A Jetpack Compose–inspired declarative UI framework, written from scratch in **Rust**. | [site](https://samoylenkodmitry.github.io/Cranpose) · [crates.io](https://crates.io/crates/cranpose) |
-| **[Showcase Cranpose](https://github.com/samoylenkodmitry/cranpose-showcase)** | A polished, cross-platform Cranpose app demonstrating liquid-glass surfaces, adaptive layouts, and motion. | [demo](https://samoylenkodmitry.github.io/cranpose-showcase/) · [releases](https://github.com/samoylenkodmitry/cranpose-showcase/releases) |
+| **[Cranos](https://github.com/samoylenkodmitry/crano)** | OS for Thicc-15/XMG-15 clevo notebook, LLM on bare metal, compiles rust, 80ms to boot, 6s to chrome in linux | this is my own OS just for myself (or for the agent bootstrap on bare metal)|
+
 
 ## Apps & Products
 
 | Project | What it is | Live |
 |---|---|---|
-| **[shrtlin](https://github.com/samoylenkodmitry/shrtlin)** | All-in-one, privacy-focused, self-hosted URL shortener for every platform — Kotlin, Ktor, Compose Multiplatform. | [shrtl.in](https://shrtl.in) |
-| **[CranScan](https://github.com/samoylenkodmitry/cranscan-models)** | A private, offline document scanner shipping on Google Play — this repo hosts its on-device ML model packs. | [site](https://cranscan.dmitrysamoylenko.in) |
-| **[Orbit Breaker](https://github.com/samoylenkodmitry/orbit-breaker)** | A circular brick breaker for Wear OS watches and Apple Watch, built with Cranpose. Turn the crown to sweep the paddle around the edge of the screen. Runs on the watch alone. | [site](https://orbitbreaker.dmitrysamoylenko.in/) · [Google Play](https://play.google.com/store/apps/details?id=com.dmitry.orbitbreaker) · [App Store](https://apps.apple.com/app/id6821956842) |
 | **[Cranslate](https://cranslate.dmitrysamoylenko.in/)** | An offline speech translator for a phone and a watch, built with Rust and Cranpose. | [site](https://cranslate.dmitrysamoylenko.in/) · [Google Play](https://play.google.com/store/apps/details?id=com.cranslate.app) · [App Store](https://apps.apple.com/app/id6821701915) |
+| **[CranScan](https://github.com/samoylenkodmitry/cranscan-models)** | A private, offline document scanner shipping on Google Play — this repo hosts its on-device ML model packs. | [site](https://cranscan.dmitrysamoylenko.in) |
+| **[Cranvr](https://github.com/samoylenkodmitry/cranvr)** | VR virtual desktop and steam games for Mac+Quest | [release](https://github.com/samoylenkodmitry/cranvr/releases) |
+| **[Orbit Breaker](https://github.com/samoylenkodmitry/orbit-breaker)** | A circular brick breaker for Wear OS watches and Apple Watch, built with Cranpose. Turn the crown to sweep the paddle around the edge of the screen. Runs on the watch alone. | [site](https://orbitbreaker.dmitrysamoylenko.in/) · [Google Play](https://play.google.com/store/apps/details?id=com.dmitry.orbitbreaker) · [App Store](https://apps.apple.com/app/id6821956842) |
 | **[cranamp](https://github.com/samoylenkodmitry/cranamp)** | A Winamp-style, Cranpose-powered multiplatform audio player. | [site](https://cranamp.dmitrysamoylenko.in/) · [demo](https://samoylenkodmitry.github.io/cranamp/) · [Google Play](https://play.google.com/store/apps/details?id=com.cranamp.app) · [App Store](https://apps.apple.com/app/id6818451356) · [Microsoft Store](https://apps.microsoft.com/detail/9N0XTC9PGM8X) · [AUR](https://aur.archlinux.org/packages/cranamp) |
 | **[Cranboard](https://cranboard.dmitrysamoylenko.in/)** | An offline system keyboard with real-time WGSL GPU-shaded material keys, a four-element control wheel, multi-word swipe, 61 layouts, and a Terminal page, built with Rust and Cranpose. | [site](https://cranboard.dmitrysamoylenko.in/) · [Google Play](https://play.google.com/store/apps/details?id=com.cranboard.app) · [App Store](https://apps.apple.com/app/id6841859180) |
 | **[cranvr](https://github.com/samoylenkodmitry/cranvr)** | Plays Windows VR games from Steam and streams Mac displays from an Apple Silicon Mac to a Meta Quest 3 over Wi-Fi or USB, built with Rust and Cranpose. | [releases](https://github.com/samoylenkodmitry/cranvr/releases) |
 | **[VibeAge](https://github.com/samoylenkodmitry/vibeage)** | A vibe-coded browser MMORPG built in TypeScript. | [vibeage.eu](https://vibeage.eu/) |
-| **[DayNight Wallpaper](https://github.com/samoylenkodmitry/daynight-video-wallpaper)** | Turns an Android home screen into a living video wallpaper that shifts with the time of day. | |
+| **[Undercroft](https://la.dmitrysamoylenko.in/)** | *better* MMORPG | [https://la.dmitrysamoylenko.in/](https://la.dmitrysamoylenko.in/) |
 | **[webmux](https://github.com/samoylenkodmitry/webmux)** | A tiny self-hosted web terminal for your tmux sessions, built for phones. | |
 | **[DMXT](https://github.com/samoylenkodmitry/dmxt)** | Create a custom USB keyboard and mouse with an Orange Pi Zero 3. | |
+| **[shrtlin](https://github.com/samoylenkodmitry/shrtlin)** | All-in-one, privacy-focused, self-hosted URL shortener for every platform — Kotlin, Ktor, Compose Multiplatform. | [shrtl.in](https://shrtl.in) |
 
 ## IDE Plugins
 
@@ -61,6 +63,7 @@
 
 | Project | What it is | Live |
 |---|---|---|
+| **[DayNight Wallpaper](https://github.com/samoylenkodmitry/daynight-video-wallpaper)** | Turns an Android home screen into a living video wallpaper that shifts with the time of day. | |
 | **[faster-serializer](https://github.com/samoylenkodmitry/faster-serializer)** | Hand-written Android library for faster POJO de/serialization and JSON parsing. | |
 | **[Fasterserializerdemo](https://github.com/samoylenkodmitry/Fasterserializerdemo)** | Reference usage of the faster-serializer library. | |
 | **[lib_BigImageView](https://github.com/samoylenkodmitry/lib_BigImageView)** | Hand-written Android view for displaying very large images. | |
