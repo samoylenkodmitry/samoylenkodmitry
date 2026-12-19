@@ -5,7 +5,7 @@
 | Project | What it is | Live |
 |---|---|---|
 | **[Cranpose](https://github.com/samoylenkodmitry/Cranpose)** | A Jetpack Compose–inspired declarative UI framework, written from scratch in **Rust**. | [site](https://samoylenkodmitry.github.io/Cranpose) · [crates.io](https://crates.io/crates/cranpose) |
-| **[Cranos](https://github.com/samoylenkodmitry/crano)** | OS for Thicc-15/XMG-15 clevo notebook, LLM on bare metal, compiles rust, 80ms to boot, 6s to chrome in linux | this is my own OS just for myself (or for the agent bootstrap on bare metal)|
+| **[Cranos](https://github.com/samoylenkodmitry/cranos)** | OS for Thicc-15/XMG-15 clevo notebook, LLM on bare metal, compiles rust, 80ms to boot, 6s to chrome in linux | this is my own OS just for myself (or for the agent bootstrap on bare metal)|
 
 
 ## Apps & Products
