@@ -1,4 +1,4 @@
-[LinkedIn](https://www.linkedin.com/in/dmitrysamoylenko/) · [Blog](https://dmitrysamoylenko.com/) · [CV](https://cv.dmitrysamoylenko.in/) · [Telegram](https://t.me/leetcode_daily_unstoppable) · [YouTube](https://www.youtube.com/@kittycat_and_keyboard)
+[Projects](https://www.dmitrysamoylenko.in/) · [LinkedIn](https://www.linkedin.com/in/dmitrysamoylenko/) · [Blog](https://dmitrysamoylenko.com/) · [CV](https://cv.dmitrysamoylenko.in/) · [Telegram](https://t.me/leetcode_daily_unstoppable) · [YouTube](https://www.youtube.com/@kittycat_and_keyboard)
 
 ## Frameworks
 
@@ -18,14 +18,14 @@
 | **[Cranslate](https://cranslate.dmitrysamoylenko.in/)** | An offline speech translator for a phone and a watch, built with Rust and Cranpose. | [site](https://cranslate.dmitrysamoylenko.in/) · [Google Play](https://play.google.com/store/apps/details?id=com.cranslate.app) · [App Store](https://apps.apple.com/app/id6821701915) |
 | **[CranScan](https://github.com/samoylenkodmitry/cranscan-models)** | A private, offline document scanner shipping on Google Play — this repo hosts its on-device ML model packs. | [site](https://cranscan.dmitrysamoylenko.in) |
 | **[Cranvr](https://github.com/samoylenkodmitry/cranvr)** | VR virtual desktop and steam games for Mac+Quest | [release](https://github.com/samoylenkodmitry/cranvr/releases) |
-| **[Orbit Breaker](https://github.com/samoylenkodmitry/orbit-breaker)** | A circular brick breaker for Wear OS watches and Apple Watch, built with Cranpose. Turn the crown to sweep the paddle around the edge of the screen. Runs on the watch alone. | [site](https://orbitbreaker.dmitrysamoylenko.in/) · [Google Play](https://play.google.com/store/apps/details?id=com.dmitry.orbitbreaker) · [App Store](https://apps.apple.com/app/id6821956842) |
+| **[Orbit Breaker](https://orbitbreaker.dmitrysamoylenko.in/)** | A circular brick breaker for Wear OS watches and Apple Watch, built with Cranpose. Turn the crown to sweep the paddle around the edge of the screen. Runs on the watch alone. | [site](https://orbitbreaker.dmitrysamoylenko.in/) · [Google Play](https://play.google.com/store/apps/details?id=com.dmitry.orbitbreaker) · [App Store](https://apps.apple.com/app/id6821956842) |
 | **[cranamp](https://github.com/samoylenkodmitry/cranamp)** | A Winamp-style, Cranpose-powered multiplatform audio player. | [site](https://cranamp.dmitrysamoylenko.in/) · [demo](https://samoylenkodmitry.github.io/cranamp/) · [Google Play](https://play.google.com/store/apps/details?id=com.cranamp.app) · [App Store](https://apps.apple.com/app/id6818451356) · [Microsoft Store](https://apps.microsoft.com/detail/9N0XTC9PGM8X) · [AUR](https://aur.archlinux.org/packages/cranamp) |
 | **[Cranboard](https://cranboard.dmitrysamoylenko.in/)** | An offline system keyboard with real-time WGSL GPU-shaded material keys, a four-element control wheel, multi-word swipe, 61 layouts, and a Terminal page, built with Rust and Cranpose. | [site](https://cranboard.dmitrysamoylenko.in/) · [Google Play](https://play.google.com/store/apps/details?id=com.cranboard.app) · [App Store](https://apps.apple.com/app/id6841859180) |
 | **[VibeAge](https://github.com/samoylenkodmitry/vibeage)** | A vibe-coded browser MMORPG built in TypeScript. | [vibeage.eu](https://vibeage.eu/) |
 | **[Undercroft](https://la.dmitrysamoylenko.in/)** | *better* MMORPG | [la.dmitrysamoylenko.in/](https://la.dmitrysamoylenko.in/) |
 | **[webmux](https://github.com/samoylenkodmitry/webmux)** | A tiny self-hosted web terminal for your tmux sessions, built for phones. | |
 | **[DMXT](https://github.com/samoylenkodmitry/dmxt)** | Create a custom USB keyboard and mouse with an Orange Pi Zero 3. | |
-| **[shrtlin](https://github.com/samoylenkodmitry/shrtlin)** | All-in-one, privacy-focused, self-hosted URL shortener for every platform — Kotlin, Ktor, Compose Multiplatform. | [shrtl.in](https://shrtl.in) |
+| **[shrtlin](https://github.com/samoylenkodmitry/shrtlin)** | All-in-one, privacy-focused, self-hosted URL shortener for every platform — Kotlin, Ktor, Compose Multiplatform. | [releases](https://github.com/samoylenkodmitry/shrtlin/releases) |
 
 ## IDE Plugins
 
@@ -46,7 +46,7 @@
 | **[whisperasr-live-translate-app](https://github.com/samoylenkodmitry/whisperasr-live-translate-app)** | macOS live-translation helper for WhisperASR. | |
 | **[clevo-thermald](https://github.com/samoylenkodmitry/clevo-thermald)** | Quiet, load-aware thermal control for Clevo laptops on Linux — CPU boost gating and manual EC fan curves (Ryzen + Nvidia). | |
 | **[Linux-AI-Assistant-scripts](https://github.com/samoylenkodmitry/Linux-AI-Assistant-scripts)** | Custom scripts to drive Whisper / OpenAI by keyboard shortcut and voice input. | |
-| **[uigen](https://github.com/samoylenkodmitry/uigen)** | An ML model for resizing Winamp skins to a precise spec. | |
+| **uigen** | An ML model for resizing Winamp skins to a precise spec. | |
 | **[soup](https://github.com/samoylenkodmitry/soup)** | A Rust "digital soup" of self-modifying bytecode organisms that replicate and mutate — early digital abiogenesis. | [arXiv](https://arxiv.org/abs/2406.19108) |
 | **[rust_debussy_clair_de_lune](https://github.com/samoylenkodmitry/rust_debussy_clair_de_lune)** | Plays Debussy's Clair de Lune from a MIDI file, in Rust. | |
 | **[bamboo-copter-3d](https://github.com/samoylenkodmitry/bamboo-copter-3d)** | 3D-printable bamboo-copter designs tuned for the Bambu Lab A1 Mini. | |
