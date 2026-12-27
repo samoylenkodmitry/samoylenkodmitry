@@ -12,6 +12,9 @@
 
 | Project | What it is | Live |
 |---|---|---|
+| **[CranGram](https://github.com/samoylenkodmitry/crangram)** | A Telegram client written in Rust with Cranpose. It supports secret chats and voice calls. | [releases](https://github.com/samoylenkodmitry/crangram/releases) |
+| **[Cransweep](https://github.com/samoylenkodmitry/cransweep)** | A disk cleanup tool for macOS and Linux. It finds old build files and caches for you to review before deletion. | [releases](https://github.com/samoylenkodmitry/cransweep/releases) |
+| **[CranDesk](https://github.com/samoylenkodmitry/crandesk)** | A remote desktop app that connects devices directly over a LAN or Tailscale. | [releases](https://github.com/samoylenkodmitry/crandesk/releases) |
 | **[Cranslate](https://cranslate.dmitrysamoylenko.in/)** | An offline speech translator for a phone and a watch, built with Rust and Cranpose. | [site](https://cranslate.dmitrysamoylenko.in/) · [Google Play](https://play.google.com/store/apps/details?id=com.cranslate.app) · [App Store](https://apps.apple.com/app/id6821701915) |
 | **[CranScan](https://github.com/samoylenkodmitry/cranscan-models)** | A private, offline document scanner shipping on Google Play — this repo hosts its on-device ML model packs. | [site](https://cranscan.dmitrysamoylenko.in) |
 | **[Cranvr](https://github.com/samoylenkodmitry/cranvr)** | VR virtual desktop and steam games for Mac+Quest | [release](https://github.com/samoylenkodmitry/cranvr/releases) |
