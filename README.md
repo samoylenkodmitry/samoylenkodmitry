@@ -1,4 +1,4 @@
-[Projects](https://www.dmitrysamoylenko.in/) · [LinkedIn](https://www.linkedin.com/in/dmitrysamoylenko/) · [Blog](https://dmitrysamoylenko.com/) · [CV](https://cv.dmitrysamoylenko.in/) · [Telegram](https://t.me/leetcode_daily_unstoppable) · [YouTube](https://www.youtube.com/@kittycat_and_keyboard)
+[Projects](https://dmitrysamoylenko.com/) · [LinkedIn](https://www.linkedin.com/in/dmitrysamoylenko/) · [Blog](https://dmitrysamoylenko.com/blog/) · [LeetCode](https://dmitrysamoylenko.com/leetcode/) · [CV](https://cv.dmitrysamoylenko.in/) · [Telegram](https://t.me/leetcode_daily_unstoppable) · [YouTube](https://www.youtube.com/@kittycat_and_keyboard)
 
 ## Frameworks
 
@@ -74,7 +74,7 @@
 | **[Android-migrate-package-to-namespace](https://github.com/samoylenkodmitry/Android-migrate-package-to-namespace)** | Hand-written script to migrate Android packages to the namespace attribute. | |
 | **[refactor_android_namespacedRClass](https://github.com/samoylenkodmitry/refactor_android_namespacedRClass)** | Refactor script for Gradle's `android.namespacedRClass=true`. | |
 | **[ComposeUiArch](https://github.com/samoylenkodmitry/ComposeUiArch)** | Scratch project exploring a reusable Jetpack Compose UI architecture. | |
-| **[s-a--m.github.io](https://github.com/samoylenkodmitry/s-a--m.github.io)** | Source for the personal site / blog. | [dmitrysamoylenko.com](https://dmitrysamoylenko.com/) |
+| **[s-a--m.github.io](https://github.com/samoylenkodmitry/s-a--m.github.io)** | Source for the personal site / blog. | [blog](https://dmitrysamoylenko.com/blog/) |
 | **[ExoPlayer-bug-reproduce](https://github.com/samoylenkodmitry/ExoPlayer-bug-reproduce)** | Minimal repro for an ExoPlayer skip bug. | |
 | **[reproduce_compose_text_bug](https://github.com/samoylenkodmitry/reproduce_compose_text_bug_1.6.0-alpha03)** | Minimal Compose layout reproducing a text bug (1.6.0-alpha03). | |
 | **[proguard-module-info-error](https://github.com/samoylenkodmitry/proguard-module-info-error)** | Repro for a ProGuard error with 3rd-party keep rules. | |
